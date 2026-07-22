@@ -1,0 +1,15 @@
+ویدیو آموزش رایگان HTML + CSS به زبان فارسی(هر ۵ ویدیو باید مشاهده شود):
+https://www.youtube.com/playlist?list=PLTEzTFAAzxQ4RZ4ZMmIKkOaUeOsLqeFTT
+
+ویدیو آموزش (غیررایگان) HTML + CSS به زبان فارسی:
+https://frontendi.com/product/html-css-course/
+
+ویدیو آموزش رایگان HTML + CSS به زبان انگلیسی:
+https://www.youtube.com/watch?v=65H6HeFJWek&list=PLKQMYw0mzXRDr6PL5A4b7dsrz1wXHGOaC
+
+منبع انگلیسی کامل برای مطالعه بیشتر، یادگیری اصولی و تمرین عملی برای HTML:
+https://www.w3schools.com/html/
+
+منبع انگلیسی کامل برای مطالعه بیشتر، یادگیری اصولی و تمرین عملی برای CSS:
+https://www.w3schools.com/css/
+

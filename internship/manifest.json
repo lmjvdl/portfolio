@@ -1,0 +1,785 @@
+{
+  "version": 2,
+  "practices": {
+    "testimonials-grid": {
+      "id": "testimonials-grid",
+      "folder": "Internship/Step1/1.4_ Practice/1.4.2_ Practice1",
+      "zip": "internship/zips/testimonials-grid.zip",
+      "fileCount": 12,
+      "files": [
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.1_ Note.txt",
+          "name": "1.4.1_ Note.txt",
+          "ext": ".txt",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.2_ Practice1/index.html",
+          "name": "index.html",
+          "ext": ".html",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.2_ Practice1/style-guide.md",
+          "name": "style-guide.md",
+          "ext": ".md",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.2_ Practice1/design/desktop-design.jpg",
+          "name": "desktop-design.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.2_ Practice1/design/mobile-design.jpg",
+          "name": "mobile-design.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.2_ Practice1/assest/images/favicon-32x32.png",
+          "name": "favicon-32x32.png",
+          "ext": ".png",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.2_ Practice1/assest/images/image-daniel.jpg",
+          "name": "image-daniel.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.2_ Practice1/assest/images/image-jeanette.jpg",
+          "name": "image-jeanette.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.2_ Practice1/assest/images/image-jonathan.jpg",
+          "name": "image-jonathan.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.2_ Practice1/assest/images/image-kira.jpg",
+          "name": "image-kira.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.2_ Practice1/assest/images/image-patrick.jpg",
+          "name": "image-patrick.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.2_ Practice1/assest/images/bg-pattern-quotation.svg",
+          "name": "bg-pattern-quotation.svg",
+          "ext": ".svg",
+          "kind": "text"
+        }
+      ]
+    },
+    "bento-landing": {
+      "id": "bento-landing",
+      "folder": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2",
+      "zip": "internship/zips/bento-landing.zip",
+      "fileCount": 21,
+      "files": [
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.1_ Note.txt",
+          "name": "1.4.1_ Note.txt",
+          "ext": ".txt",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2/index.html",
+          "name": "index.html",
+          "ext": ".html",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2/style-guide.md",
+          "name": "style-guide.md",
+          "ext": ".md",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2/design/desktop-design.jpg",
+          "name": "desktop-design.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2/design/mobile-design.jpg",
+          "name": "mobile-design.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2/assets/images/favicon-32x32.png",
+          "name": "favicon-32x32.png",
+          "ext": ".png",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2/assets/images/illustration-ai-content.webp",
+          "name": "illustration-ai-content.webp",
+          "ext": ".webp",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2/assets/images/illustration-audience-growth.webp",
+          "name": "illustration-audience-growth.webp",
+          "ext": ".webp",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2/assets/images/illustration-consistent-schedule.webp",
+          "name": "illustration-consistent-schedule.webp",
+          "ext": ".webp",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2/assets/images/illustration-create-post.webp",
+          "name": "illustration-create-post.webp",
+          "ext": ".webp",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2/assets/images/illustration-five-stars.webp",
+          "name": "illustration-five-stars.webp",
+          "ext": ".webp",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2/assets/images/illustration-grow-followers.webp",
+          "name": "illustration-grow-followers.webp",
+          "ext": ".webp",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2/assets/images/illustration-multiple-platforms.webp",
+          "name": "illustration-multiple-platforms.webp",
+          "ext": ".webp",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2/assets/images/illustration-schedule-posts.webp",
+          "name": "illustration-schedule-posts.webp",
+          "ext": ".webp",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2/assets/fonts/DMSans-Italic-VariableFont_opsz,wght.ttf",
+          "name": "DMSans-Italic-VariableFont_opsz,wght.ttf",
+          "ext": ".ttf",
+          "kind": "binary"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2/assets/fonts/DMSans-VariableFont_opsz,wght.ttf",
+          "name": "DMSans-VariableFont_opsz,wght.ttf",
+          "ext": ".ttf",
+          "kind": "binary"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2/assets/fonts/OFL.txt",
+          "name": "OFL.txt",
+          "ext": ".txt",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2/assets/fonts/README.txt",
+          "name": "README.txt",
+          "ext": ".txt",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2/assets/fonts/static/DMSans-Medium.ttf",
+          "name": "DMSans-Medium.ttf",
+          "ext": ".ttf",
+          "kind": "binary"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2/assets/fonts/static/DMSans-MediumItalic.ttf",
+          "name": "DMSans-MediumItalic.ttf",
+          "ext": ".ttf",
+          "kind": "binary"
+        },
+        {
+          "path": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2/assets/fonts/static/DMSans-Regular.ttf",
+          "name": "DMSans-Regular.ttf",
+          "ext": ".ttf",
+          "kind": "binary"
+        }
+      ]
+    },
+    "fylo": {
+      "id": "fylo",
+      "folder": "Internship/Step2/2.4 Practice(Bootstrap or Tailwind)/2.4.2 Project",
+      "zip": "internship/zips/fylo.zip",
+      "fileCount": 18,
+      "files": [
+        {
+          "path": "Internship/Step2/2.4 Practice(Bootstrap or Tailwind)/2.4.1 Note.txt",
+          "name": "2.4.1 Note.txt",
+          "ext": ".txt",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step2/2.4 Practice(Bootstrap or Tailwind)/2.4.2 Project/index.html",
+          "name": "index.html",
+          "ext": ".html",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step2/2.4 Practice(Bootstrap or Tailwind)/2.4.2 Project/style-guide.md",
+          "name": "style-guide.md",
+          "ext": ".md",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step2/2.4 Practice(Bootstrap or Tailwind)/2.4.2 Project/design/active-states.jpg",
+          "name": "active-states.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step2/2.4 Practice(Bootstrap or Tailwind)/2.4.2 Project/design/desktop-design.jpg",
+          "name": "desktop-design.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step2/2.4 Practice(Bootstrap or Tailwind)/2.4.2 Project/design/desktop-preview.jpg",
+          "name": "desktop-preview.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step2/2.4 Practice(Bootstrap or Tailwind)/2.4.2 Project/design/mobile-design.jpg",
+          "name": "mobile-design.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step2/2.4 Practice(Bootstrap or Tailwind)/2.4.2 Project/images/avatar-testimonial.jpg",
+          "name": "avatar-testimonial.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step2/2.4 Practice(Bootstrap or Tailwind)/2.4.2 Project/images/favicon-32x32.png",
+          "name": "favicon-32x32.png",
+          "ext": ".png",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step2/2.4 Practice(Bootstrap or Tailwind)/2.4.2 Project/images/bg-curve-desktop.svg",
+          "name": "bg-curve-desktop.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step2/2.4 Practice(Bootstrap or Tailwind)/2.4.2 Project/images/bg-curve-mobile.svg",
+          "name": "bg-curve-mobile.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step2/2.4 Practice(Bootstrap or Tailwind)/2.4.2 Project/images/icon-arrow.svg",
+          "name": "icon-arrow.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step2/2.4 Practice(Bootstrap or Tailwind)/2.4.2 Project/images/icon-email.svg",
+          "name": "icon-email.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step2/2.4 Practice(Bootstrap or Tailwind)/2.4.2 Project/images/icon-phone.svg",
+          "name": "icon-phone.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step2/2.4 Practice(Bootstrap or Tailwind)/2.4.2 Project/images/icon-quotes.svg",
+          "name": "icon-quotes.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step2/2.4 Practice(Bootstrap or Tailwind)/2.4.2 Project/images/illustration-1.svg",
+          "name": "illustration-1.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step2/2.4 Practice(Bootstrap or Tailwind)/2.4.2 Project/images/illustration-2.svg",
+          "name": "illustration-2.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step2/2.4 Practice(Bootstrap or Tailwind)/2.4.2 Project/images/logo.svg",
+          "name": "logo.svg",
+          "ext": ".svg",
+          "kind": "text"
+        }
+      ]
+    },
+    "mortgage-calculator": {
+      "id": "mortgage-calculator",
+      "folder": "Internship/Step3/3.4 Practice/3.4.2 Practice1",
+      "zip": "internship/zips/mortgage-calculator.zip",
+      "fileCount": 22,
+      "files": [
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.1 Note.txt",
+          "name": "3.4.1 Note.txt",
+          "ext": ".txt",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.2 Practice1/index.html",
+          "name": "index.html",
+          "ext": ".html",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.2 Practice1/style-guide.md",
+          "name": "style-guide.md",
+          "ext": ".md",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.2 Practice1/design/active-states.jpg",
+          "name": "active-states.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.2 Practice1/design/desktop-design-completed.jpg",
+          "name": "desktop-design-completed.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.2 Practice1/design/desktop-design-empty.jpg",
+          "name": "desktop-design-empty.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.2 Practice1/design/error-states.jpg",
+          "name": "error-states.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.2 Practice1/design/hover-states.jpg",
+          "name": "hover-states.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.2 Practice1/design/mobile-design-completed.jpg",
+          "name": "mobile-design-completed.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.2 Practice1/design/mobile-design-empty.jpg",
+          "name": "mobile-design-empty.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.2 Practice1/assets/images/favicon-32x32.png",
+          "name": "favicon-32x32.png",
+          "ext": ".png",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.2 Practice1/preview.jpg",
+          "name": "preview.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.2 Practice1/assets/fonts/OFL.txt",
+          "name": "OFL.txt",
+          "ext": ".txt",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.2 Practice1/assets/fonts/PlusJakartaSans-Italic-VariableFont_wght.ttf",
+          "name": "PlusJakartaSans-Italic-VariableFont_wght.ttf",
+          "ext": ".ttf",
+          "kind": "binary"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.2 Practice1/assets/fonts/PlusJakartaSans-VariableFont_wght.ttf",
+          "name": "PlusJakartaSans-VariableFont_wght.ttf",
+          "ext": ".ttf",
+          "kind": "binary"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.2 Practice1/assets/fonts/README.txt",
+          "name": "README.txt",
+          "ext": ".txt",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.2 Practice1/assets/fonts/static/PlusJakartaSans-Bold.ttf",
+          "name": "PlusJakartaSans-Bold.ttf",
+          "ext": ".ttf",
+          "kind": "binary"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.2 Practice1/assets/fonts/static/PlusJakartaSans-Medium.ttf",
+          "name": "PlusJakartaSans-Medium.ttf",
+          "ext": ".ttf",
+          "kind": "binary"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.2 Practice1/assets/images/icon-calculator.svg",
+          "name": "icon-calculator.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.2 Practice1/assets/images/illustration-empty.svg",
+          "name": "illustration-empty.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.2 Practice1/README-template.md",
+          "name": "README-template.md",
+          "ext": ".md",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.2 Practice1/README.md",
+          "name": "README.md",
+          "ext": ".md",
+          "kind": "text"
+        }
+      ]
+    },
+    "browser-extensions": {
+      "id": "browser-extensions",
+      "folder": "Internship/Step3/3.4 Practice/3.4.3 Practice2",
+      "zip": "internship/zips/browser-extensions.zip",
+      "fileCount": 42,
+      "files": [
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.1 Note.txt",
+          "name": "3.4.1 Note.txt",
+          "ext": ".txt",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/index.html",
+          "name": "index.html",
+          "ext": ".html",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/style-guide.md",
+          "name": "style-guide.md",
+          "ext": ".md",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/design/desktop-design-dark-active.jpg",
+          "name": "desktop-design-dark-active.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/design/desktop-design-dark-focus.jpg",
+          "name": "desktop-design-dark-focus.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/design/desktop-design-dark-hover.jpg",
+          "name": "desktop-design-dark-hover.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/design/desktop-design-dark-inactive.jpg",
+          "name": "desktop-design-dark-inactive.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/design/desktop-design-dark.jpg",
+          "name": "desktop-design-dark.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/design/desktop-design-light-active.jpg",
+          "name": "desktop-design-light-active.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/design/desktop-design-light-focus.jpg",
+          "name": "desktop-design-light-focus.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/design/desktop-design-light-hover.jpg",
+          "name": "desktop-design-light-hover.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/design/desktop-design-light-inactive.jpg",
+          "name": "desktop-design-light-inactive.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/design/desktop-design-light.jpg",
+          "name": "desktop-design-light.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/design/mobile-design-dark.jpg",
+          "name": "mobile-design-dark.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/design/mobile-design-light.jpg",
+          "name": "mobile-design-light.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/images/favicon-32x32.png",
+          "name": "favicon-32x32.png",
+          "ext": ".png",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/preview.jpg",
+          "name": "preview.jpg",
+          "ext": ".jpg",
+          "kind": "image"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/fonts/NotoSans-Italic-VariableFont_wdth,wght.ttf",
+          "name": "NotoSans-Italic-VariableFont_wdth,wght.ttf",
+          "ext": ".ttf",
+          "kind": "binary"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/fonts/NotoSans-VariableFont_wdth,wght.ttf",
+          "name": "NotoSans-VariableFont_wdth,wght.ttf",
+          "ext": ".ttf",
+          "kind": "binary"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/fonts/OFL.txt",
+          "name": "OFL.txt",
+          "ext": ".txt",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/fonts/README.txt",
+          "name": "README.txt",
+          "ext": ".txt",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/fonts/static/NotoSans-Bold.ttf",
+          "name": "NotoSans-Bold.ttf",
+          "ext": ".ttf",
+          "kind": "binary"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/fonts/static/NotoSans-Medium.ttf",
+          "name": "NotoSans-Medium.ttf",
+          "ext": ".ttf",
+          "kind": "binary"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/fonts/static/NotoSans-Regular.ttf",
+          "name": "NotoSans-Regular.ttf",
+          "ext": ".ttf",
+          "kind": "binary"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/images/icon-moon.svg",
+          "name": "icon-moon.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/images/icon-sun.svg",
+          "name": "icon-sun.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/images/logo-console-plus.svg",
+          "name": "logo-console-plus.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/images/logo-devlens.svg",
+          "name": "logo-devlens.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/images/logo-dom-snapshot.svg",
+          "name": "logo-dom-snapshot.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/images/logo-grid-guides.svg",
+          "name": "logo-grid-guides.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/images/logo-json-wizard.svg",
+          "name": "logo-json-wizard.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/images/logo-link-checker.svg",
+          "name": "logo-link-checker.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/images/logo-markup-notes.svg",
+          "name": "logo-markup-notes.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/images/logo-palette-picker.svg",
+          "name": "logo-palette-picker.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/images/logo-speed-boost.svg",
+          "name": "logo-speed-boost.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/images/logo-style-spy.svg",
+          "name": "logo-style-spy.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/images/logo-tab-master-pro.svg",
+          "name": "logo-tab-master-pro.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/images/logo-viewport-buddy.svg",
+          "name": "logo-viewport-buddy.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/assets/images/logo.svg",
+          "name": "logo.svg",
+          "ext": ".svg",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/data.json",
+          "name": "data.json",
+          "ext": ".json",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/README-template.md",
+          "name": "README-template.md",
+          "ext": ".md",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step3/3.4 Practice/3.4.3 Practice2/README.md",
+          "name": "README.md",
+          "ext": ".md",
+          "kind": "text"
+        }
+      ]
+    },
+    "codinn": {
+      "id": "codinn",
+      "folder": "Internship/Step4/4.5 Practice",
+      "zip": "internship/zips/codinn.zip",
+      "fileCount": 7,
+      "files": [
+        {
+          "path": "Internship/Step4/4.1 Note.txt",
+          "name": "4.1 Note.txt",
+          "ext": ".txt",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step4/4.3 Nextjs(optional)/4.3.1 Note.txt",
+          "name": "4.3.1 Note.txt",
+          "ext": ".txt",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step4/4.4 MUI(optioanl)/4.4.1 Note.txt",
+          "name": "4.4.1 Note.txt",
+          "ext": ".txt",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step4/4.5 Practice/4.5.1 Note.txt",
+          "name": "4.5.1 Note.txt",
+          "ext": ".txt",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step4/4.2 React/4.2.1 Plan.docx",
+          "name": "4.2.1 Plan.docx",
+          "ext": ".docx",
+          "kind": "binary"
+        },
+        {
+          "path": "Internship/Step4/4.3 Nextjs(optional)/4.3.2 Plan.txt",
+          "name": "4.3.2 Plan.txt",
+          "ext": ".txt",
+          "kind": "text"
+        },
+        {
+          "path": "Internship/Step4/4.4 MUI(optioanl)/4.4.2 Plan.txt",
+          "name": "4.4.2 Plan.txt",
+          "ext": ".txt",
+          "kind": "text"
+        }
+      ]
+    }
+  }
+}

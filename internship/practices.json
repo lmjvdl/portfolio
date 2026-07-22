@@ -1,0 +1,175 @@
+{
+  "testimonials-grid": {
+    "title": { "fa": "Testimonials Grid", "en": "Testimonials Grid" },
+    "desc": {
+      "fa": "گرید کارت‌های نظرات — پیاده‌سازی ریسپانسیو برای دسکتاپ و موبایل با HTML و CSS خالص.",
+      "en": "Testimonial card grid — responsive desktop & mobile layout with pure HTML and CSS."
+    },
+    "folder": "Internship/Step1/1.4_ Practice/1.4.2_ Practice1",
+    "extras": ["Internship/Step1/1.4_ Practice/1.4.1_ Note.txt"],
+    "sections": [
+      {
+        "id": "mentor",
+        "title": { "fa": "یادداشت مربی", "en": "Mentor note" },
+        "copyable": false,
+        "body": {
+          "fa": "قبل از رفتن به فاز بعد، این دو پروژه عملی را کامل انجام دهید. اگر مفاهیم HTML و CSS را اینجا محکم نکنید، در ادامه مسیر همیشه با چالش روبه‌رو می‌شوید.\n\nتا حد امکان از GPT استفاده نکنید. اول با جستجو مشکل را حل کنید، بعد از من بپرسید و در آخر سراغ هوش مصنوعی بروید. قدرت جستجو یکی از مهم‌ترین مهارت‌های هر برنامه‌نویس است.\n\nساختار پوشه پروژه:\n• design — طرح دسکتاپ و موبایل\n• assest — فونت‌ها و تصاویر\n• style-guide.md — رنگ‌ها، تایپوگرافی و سایزها\n• index.html — متن‌های آماده برای استفاده در تمرین اول\n\nحتماً در پروژه از Git استفاده کنید.\n\nویدیوی کمکی: https://www.aparat.com/v/dhLCj",
+          "en": "Complete both practice projects before moving to the next phase. If you don't solidify HTML and CSS here, you'll keep struggling later.\n\nAvoid GPT as much as possible. Search first, ask me second, use AI only as a last resort. Search skills are essential for every developer.\n\nProject folder structure:\n• design — desktop & mobile mockups\n• assest — fonts and images\n• style-guide.md — colors, typography, sizes\n• index.html — ready-made copy for the first exercise\n\nUse Git in your project.\n\nHelpful video: https://www.aparat.com/v/dhLCj"
+        }
+      },
+      {
+        "id": "copy-text",
+        "title": { "fa": "متن‌های آماده صفحه", "en": "Page copy (starter text)" },
+        "copyable": true,
+        "body": {
+          "fa": "Daniel Clifford\nVerified Graduate\n\nI received a job offer mid-course, and the subjects I learned were current, if not more so, in the company I joined. I honestly feel I got every penny's worth.\n\n\" I was an EMT for many years before I joined the bootcamp. I've been looking to make a transition and have heard some people who had an amazing experience here. I signed up for the free intro course and found it incredibly fun! I enrolled shortly thereafter. The next 12 weeks was the best - and most grueling - time of my life. Since completing the course, I've successfully switched careers, working as a Software Engineer at a VR startup. \"\n\nJonathan Walters\nVerified Graduate\n\nThe team was very supportive and kept me motivated\n\n\" I started as a total newbie with virtually no coding skills. I now work as a mobile engineer for a big company. This was one of the best investments I've made in myself. \"\n\nJeanette Harmon\nVerified Graduate\n\nAn overall wonderful and rewarding experience\n\n\" Thank you for the wonderful experience! I now have a job I really enjoy, and make a good living while doing something I love. \"\n\nPatrick Abrams\nVerified Graduate\n\nAwesome teaching support from TAs who did the bootcamp themselves. Getting guidance from them and learning from their experiences was easy.\n\n\" The staff seem genuinely concerned about my progress which I find really refreshing. The program gave me the confidence necessary to be able to go out in the world and present myself as a capable junior developer. The standard is above the rest. You will get the personal attention you need from an incredible community of smart and amazing people. \"\n\nKira Whittle\nVerified Graduate\n\nSuch a life-changing experience. Highly recommended!\n\n\" Before joining the bootcamp, I've never written a line of code. I needed some structure from professionals who can help me learn programming step by step. I was encouraged to enroll by a former student of theirs who can only say wonderful things about the program. The entire curriculum and staff did not disappoint. They were very hands-on and I never had to wait long for assistance. The agile team project, in particular, was outstanding. It took my learning to the next level in a way that no tutorial could ever have. In fact, I've often referred to it during interviews as an example of my developent experience. It certainly helped me land a job as a full-stack developer after receiving multiple offers. 100% recommend! \"",
+          "en": "Daniel Clifford\nVerified Graduate\n\nI received a job offer mid-course, and the subjects I learned were current, if not more so, in the company I joined. I honestly feel I got every penny's worth.\n\n\" I was an EMT for many years before I joined the bootcamp. I've been looking to make a transition and have heard some people who had an amazing experience here. I signed up for the free intro course and found it incredibly fun! I enrolled shortly thereafter. The next 12 weeks was the best - and most grueling - time of my life. Since completing the course, I've successfully switched careers, working as a Software Engineer at a VR startup. \"\n\nJonathan Walters\nVerified Graduate\n\nThe team was very supportive and kept me motivated\n\n\" I started as a total newbie with virtually no coding skills. I now work as a mobile engineer for a big company. This was one of the best investments I've made in myself. \"\n\nJeanette Harmon\nVerified Graduate\n\nAn overall wonderful and rewarding experience\n\n\" Thank you for the wonderful experience! I now have a job I really enjoy, and make a good living while doing something I love. \"\n\nPatrick Abrams\nVerified Graduate\n\nAwesome teaching support from TAs who did the bootcamp themselves. Getting guidance from them and learning from their experiences was easy.\n\n\" The staff seem genuinely concerned about my progress which I find really refreshing. The program gave me the confidence necessary to be able to go out in the world and present myself as a capable junior developer. The standard is above the rest. You will get the personal attention you need from an incredible community of smart and amazing people. \"\n\nKira Whittle\nVerified Graduate\n\nSuch a life-changing experience. Highly recommended!\n\n\" Before joining the bootcamp, I've never written a line of code. I needed some structure from professionals who can help me learn programming step by step. I was encouraged to enroll by a former student of theirs who can only say wonderful things about the program. The entire curriculum and staff did not disappoint. They were very hands-on and I never had to wait long for assistance. The agile team project, in particular, was outstanding. It took my learning to the next level in a way that no tutorial could ever have. In fact, I've often referred to it during interviews as an example of my developent experience. It certainly helped me land a job as a full-stack developer after receiving multiple offers. 100% recommend! \""
+        }
+      },
+      {
+        "id": "style-guide",
+        "title": { "fa": "راهنمای استایل", "en": "Style guide" },
+        "copyable": true,
+        "body": {
+          "fa": "عرض طراحی:\n• موبایل: 375px\n• دسکتاپ: 1440px\n\nرنگ‌های اصلی:\n• Purple 50: hsl(260, 100%, 95%)\n• Purple 300: hsl(264, 82%, 80%)\n• Purple 500: hsl(263, 55%, 52%)\n\nخنثی:\n• White, Grey 100/200/400/500, Dark blue, Black\n\nتایپوگرافی:\n• فونت: Barlow Semi Condensed\n• وزن: 500, 600\n• اندازه متن: 13px",
+          "en": "Design widths:\n• Mobile: 375px\n• Desktop: 1440px\n\nPrimary colors:\n• Purple 50: hsl(260, 100%, 95%)\n• Purple 300: hsl(264, 82%, 80%)\n• Purple 500: hsl(263, 55%, 52%)\n\nNeutrals:\n• White, Grey 100/200/400/500, Dark blue, Black\n\nTypography:\n• Font: Barlow Semi Condensed\n• Weights: 500, 600\n• Body size: 13px"
+        }
+      }
+    ]
+  },
+  "bento-landing": {
+    "title": { "fa": "Bento Landing", "en": "Bento Landing" },
+    "desc": {
+      "fa": "لندینگ Bento-style با چیدمان پیچیده — تمرین ریسپانسیو پیشرفته‌تر فاز ۱.",
+      "en": "Bento-style landing with a complex layout — an advanced responsive exercise from Phase 1."
+    },
+    "folder": "Internship/Step1/1.4_ Practice/1.4.3_ Practice2",
+    "extras": ["Internship/Step1/1.4_ Practice/1.4.1_ Note.txt"],
+    "sections": [
+      {
+        "id": "mentor",
+        "title": { "fa": "یادداشت مربی", "en": "Mentor note" },
+        "copyable": false,
+        "body": {
+          "fa": "همان نکات پروژه‌های فاز ۱ را رعایت کنید: بدون GPT، با جستجو پیش بروید، Git را فراموش نکنید.\n\nاین تمرین چیدمان Bento و گرید پیچیده‌تر را هدف می‌گیرد. از پوشه design برای دقت در جزئیات استفاده کنید و style-guide را مبنای رنگ و تایپوگرافی قرار دهید.",
+          "en": "Follow the same Phase 1 rules: no GPT, search first, use Git.\n\nThis exercise focuses on Bento layout and a more complex grid. Use the design folder for pixel-level accuracy and follow the style guide for colors and typography."
+        }
+      },
+      {
+        "id": "structure",
+        "title": { "fa": "ساختار پروژه", "en": "Project structure" },
+        "copyable": false,
+        "body": {
+          "fa": "• design — طرح دسکتاپ و موبایل\n• assets — تصاویر و فونت‌ها\n• style-guide.md — مشخصات طراحی\n• index.html — نقطه شروع کدنویسی",
+          "en": "• design — desktop & mobile mockups\n• assets — images and fonts\n• style-guide.md — design tokens\n• index.html — starting point for your code"
+        }
+      }
+    ]
+  },
+  "fylo": {
+    "title": { "fa": "Fylo Landing Page", "en": "Fylo Landing Page" },
+    "desc": {
+      "fa": "لندینگ دو ستونه با اسکرول — Bootstrap یا Tailwind به انتخاب خودتان.",
+      "en": "Two-column scrollable landing — build with Bootstrap or Tailwind of your choice."
+    },
+    "folder": "Internship/Step2/2.4 Practice(Bootstrap or Tailwind)/2.4.2 Project",
+    "extras": ["Internship/Step2/2.4 Practice(Bootstrap or Tailwind)/2.4.1 Note.txt"],
+    "sections": [
+      {
+        "id": "mentor",
+        "title": { "fa": "یادداشت مربی", "en": "Mentor note" },
+        "copyable": false,
+        "body": {
+          "fa": "ساختار این پروژه شبیه تمرین‌های فاز ۱ است، اما باید با فریم‌ورکی که یاد گرفتید (Bootstrap یا Tailwind) پیاده‌سازی شود.\n\nنکات مهم:\n• ترکیب pure CSS و فریم‌ورک — مثلاً استایل scrollbar با Sass یا CSS خالص\n• استایل scrollbar را cross-browser در نظر بگیرید (Chrome, Firefox, …)\n• برای پیش‌نمایش SVGها می‌توانید از svgtopng.com استفاده کنید\n• بعضی المان‌ها را عمداً بدون فریم‌ورک بزنید تا تفاوت را درک کنید\n\nموفق باشید — قدم بعدی فاز ۳ است.",
+          "en": "The folder structure is similar to Phase 1 exercises, but you must build with the CSS framework you studied (Bootstrap or Tailwind).\n\nKey points:\n• Mix pure CSS and your framework — e.g. style the scrollbar with Sass or plain CSS\n• Consider cross-browser scrollbar styling (Chrome, Firefox, …)\n• For SVG previews you can use svgtopng.com\n• Build some elements without the framework on purpose to understand the difference\n\nGood luck — Phase 3 is next."
+        }
+      }
+    ]
+  },
+  "mortgage-calculator": {
+    "title": { "fa": "Mortgage Calculator", "en": "Mortgage Calculator" },
+    "desc": {
+      "fa": "ماشین‌حساب وام — فرم، اعتبارسنجی و محاسبات با JavaScript.",
+      "en": "Mortgage calculator — forms, validation, and calculations with JavaScript."
+    },
+    "folder": "Internship/Step3/3.4 Practice/3.4.2 Practice1",
+    "extras": ["Internship/Step3/3.4 Practice/3.4.1 Note.txt"],
+    "sections": [
+      {
+        "id": "mentor",
+        "title": { "fa": "یادداشت مربی", "en": "Mentor note" },
+        "copyable": false,
+        "body": {
+          "fa": "دو پروژه JS بین ۲ تا چند روز — اگر TypeScript خوانده‌اید، یکی با TS و یکی با JS بزنید.\n\nروی جزئیات design تمرکز کنید: hover، click، حالت active/inactive. اگر سوالی بیشتر از پروژه‌های قبل دارید طبیعی است — اول خودتان جستجو کنید.\n\nاستایل را ترجیحاً با pure CSS بزنید. README هر پروژه را کامل بنویسید.\n\nموفق باشید!",
+          "en": "Two JS projects, roughly 2+ days each — if you studied TypeScript, build one in TS and one in JS.\n\nFocus on design details: hover, click, active/inactive states. More questions than before is normal — search first.\n\nPrefer pure CSS for styling. Write a proper README for each project.\n\nGood luck!"
+        }
+      }
+    ]
+  },
+  "browser-extensions": {
+    "title": { "fa": "Browser Extensions UI", "en": "Browser Extensions UI" },
+    "desc": {
+      "fa": "مدیریت افزونه‌ها — فیلتر، تم روشن/تاریک و تعاملات UI.",
+      "en": "Extension manager UI — filtering, light/dark theme, and interactive states."
+    },
+    "folder": "Internship/Step3/3.4 Practice/3.4.3 Practice2",
+    "extras": ["Internship/Step3/3.4 Practice/3.4.1 Note.txt"],
+    "sections": [
+      {
+        "id": "mentor",
+        "title": { "fa": "یادداشت مربی", "en": "Mentor note" },
+        "copyable": false,
+        "body": {
+          "fa": "پوشه design چندین حالت دارد: hover، focus، active، inactive — برای تم روشن و تاریک. هر حالت را دقیق پیاده کنید.\n\nاز data.json برای داده‌های افزونه‌ها استفاده کنید. README و Git را جدی بگیرید.",
+          "en": "The design folder includes multiple states: hover, focus, active, inactive — for light and dark themes. Implement each state accurately.\n\nUse data.json for extension data. Take README and Git seriously."
+        }
+      }
+    ]
+  },
+  "codinn": {
+    "title": { "fa": "۱۰ تمرین Codinn", "en": "10 Codinn Exercises" },
+    "desc": {
+      "fa": "از کامپوننت ساده تا پروژه سطح مصاحبه — ابتدا دمو ببینید، بعد خودتان بزنید.",
+      "en": "From simple components to interview-level projects — watch the demo first, then build."
+    },
+    "folder": "Internship/Step4/4.5 Practice",
+    "extras": [
+      "Internship/Step4/4.1 Note.txt",
+      "Internship/Step4/4.2 React/4.2.1 Plan.docx",
+      "Internship/Step4/4.3 Nextjs(optional)/4.3.1 Note.txt",
+      "Internship/Step4/4.3 Nextjs(optional)/4.3.2 Plan.txt",
+      "Internship/Step4/4.4 MUI(optioanl)/4.4.1 Note.txt",
+      "Internship/Step4/4.4 MUI(optioanl)/4.4.2 Plan.txt"
+    ],
+    "external": "https://www.codinn.dev/",
+    "sections": [
+      {
+        "id": "phase-intro",
+        "title": { "fa": "شروع فاز ۴", "en": "Phase 4 intro" },
+        "copyable": false,
+        "body": {
+          "fa": "به فاز React و Next.js خوش آمدید. React یک library است و Next.js فریم‌ورک روی React.\n\nپیشنهاد: React + Next.js را یاد بگیرید. Next.js اختیاری است اما شدیداً توصیه می‌شود — سرعت develop و SEO بهتر می‌شود.\n\nقبل از تمرین‌ها، ویدیوی framework vs library را ببینید و React را با یک صفحه و یک پروژه ساده شروع کنید.",
+          "en": "Welcome to the React & Next.js phase. React is a library; Next.js is a framework on top of React.\n\nRecommendation: learn React + Next.js. Next.js is optional but strongly recommended — faster development and better SEO.\n\nBefore exercises, watch the framework vs library video and start React with a simple page and small project."
+        }
+      },
+      {
+        "id": "exercises",
+        "title": { "fa": "راهنمای ۱۰ تمرین", "en": "10 exercises guide" },
+        "copyable": false,
+        "body": {
+          "fa": "۱۰ تمرین روی codinn.dev — از ساده تا سخت.\n\nقوانین:\n• اول دمو را ببینید، بعد خودتان بزنید\n• اگر TS خوانده‌اید: نصف با TS، نصف با JS\n• استایل: pure CSS (نه Bootstrap/Tailwind/MUI برای CSS)\n• MUI فقط اگر React خوانده‌اید — برای کامپوننت‌های UI\n• ۵ تمرین با React، ۵ تا با Next.js (اگر Next خوانده‌اید)\n• هر تمرین README + لینک GitHub داشته باشد\n• Git workflow: branch، commit مرتب، push منظم\n• clean code — اگر نمی‌دانید چرا، search کنید نه AI\n• API ندارید — داده mock یا local\n• ترکیب‌های مختلف (React+Bootstrap، Next+MUI، …) را امتحان کنید\n\nلینک: https://www.codinn.dev/",
+          "en": "10 exercises on codinn.dev — easy to hard.\n\nRules:\n• Watch the demo first, then build\n• If you studied TS: half in TS, half in JS\n• Styling: pure CSS (not Bootstrap/Tailwind/MUI for CSS)\n• MUI only if you studied React — for UI components\n• 5 exercises with React, 5 with Next.js (if you studied Next)\n• Each exercise needs README + GitHub link\n• Git workflow: branches, regular commits, steady pushes\n• Clean code — if unsure why, search don't AI\n• No API — mock or local data\n• Try different stacks (React+Bootstrap, Next+MUI, …)\n\nLink: https://www.codinn.dev/"
+        }
+      },
+      {
+        "id": "next-mui",
+        "title": { "fa": "Next.js و MUI (اختیاری)", "en": "Next.js & MUI (optional)" },
+        "copyable": false,
+        "body": {
+          "fa": "Next.js: اگر وقت دارید حتماً بخوانید — develop و deploy سریع‌تر می‌شود. React و Next شباهت زیادی دارند؛ یک بخش را با React و بقیه را با Next بزنید.\n\nMUI: کتابخانه کامپوننت UI برای React — Dialog، Button و صدها کامپوننت آماده. استایل‌دهی را به MUI بسپارید و روی منطق تمرکز کنید. مستندات را بخوانید، search کنید، customize کنید.",
+          "en": "Next.js: study it if you can — faster develop and deploy. React and Next are very similar; build one part with React and the rest with Next.\n\nMUI: React UI component library — Dialog, Button, and hundreds of ready components. Let MUI handle styling and focus on logic. Read docs, search, customize."
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+ویدیو آموزش رایگان Git و Github به زبان فارسی:
+https://www.youtube.com/watch?v=TEx_mRpIDkA&t=4618s
+
+ویدیو آموزش رایگان Git به زبان انگلیسی:
+https://www.youtube.com/watch?v=8JJ101D3knE
+
+ویدیو آموزش غیررایگان Git به زبان فارسی به همراه certificate:
+https://quera.org/college/landpage/8241/git
+
+منبع اصلی آموزش Git:
+https://git-scm.com/docs/git

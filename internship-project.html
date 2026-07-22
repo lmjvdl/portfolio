@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Practice Project</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Vazir';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/Vazir/Vazir-FD-WOL.woff') format('woff')}
+@font-face{font-family:'Vazir';font-style:normal;font-weight:500;font-display:swap;src:url('assets/fonts/Vazir/Vazir-Medium-FD-WOL.woff') format('woff')}
+@font-face{font-family:'Vazir';font-style:normal;font-weight:700;font-display:swap;src:url('assets/fonts/Vazir/Vazir-Bold-FD-WOL.woff') format('woff')}
+:root{
+  --bg:#0A0E16;--bg-panel:#10161F;--bg-elevated:#141C28;--accent:#00E5C7;--accent-dim:#00E5C71a;
+  --accent-2:#FFB454;--text:#E8EDF4;--text-dim:#8B98AC;--text-faint:#4E5A70;
+  --border:rgba(255,255,255,.08);--border-strong:rgba(255,255,255,.16);--radius:14px;
+  --font-display:'Poppins',sans-serif;--font-body:'Poppins',sans-serif;--font-mono:'JetBrains Mono',monospace;--maxw:960px;
+}
+html[dir="rtl"]{--font-display:'Vazir',sans-serif;--font-body:'Vazir',sans-serif;--font-mono:'Vazir',monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:var(--font-body);line-height:1.75;font-size:15px;
+  background-image:radial-gradient(circle at 15% 0%,rgba(0,229,199,.08),transparent 45%),radial-gradient(circle at 85% 15%,rgba(255,180,84,.06),transparent 40%)}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--maxw);margin:0 auto;padding-inline:24px}
+.topbar{position:sticky;top:0;z-index:50;padding:14px 0;background:rgba(10,14,22,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.back{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:10px;border:1px solid var(--border-strong);font-size:13px;transition:.2s}
+.back:hover{border-color:var(--accent);color:var(--accent)}
+.back svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2}
+.lang-switch{display:flex;gap:4px;padding:4px;border-radius:10px;background:var(--bg-panel);border:1px solid var(--border)}
+.lang-switch button{padding:7px 14px;border:none;border-radius:8px;background:transparent;color:var(--text-dim);font-family:var(--font-body);font-size:12px;cursor:pointer;transition:.2s}
+.lang-switch button.active{background:var(--accent-dim);color:var(--accent)}
+.hero{padding:44px 0 32px}
+.eyebrow{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:12px;font-weight:600}
+h1{font-family:var(--font-display);font-size:clamp(28px,4.5vw,40px);font-weight:700;line-height:1.2;margin-bottom:14px;letter-spacing:-.02em}
+.hero-desc{color:var(--text-dim);font-size:16px;max-width:58ch;line-height:1.8;margin-bottom:22px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:10px;font-size:13px;font-weight:500;border:1px solid var(--border-strong);cursor:pointer;font-family:var(--font-body);transition:.22s}
+.btn-primary{background:var(--accent);color:#04140F;border-color:var(--accent)}
+.btn-primary:hover{background:#22f0d4;transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--text)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.btn svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2}
+.folder-pill{display:inline-block;margin-top:8px;font-size:12px;padding:6px 12px;border-radius:8px;background:var(--bg-panel);border:1px solid var(--border);color:var(--text-faint);word-break:break-all}
+.content{padding-bottom:88px}
+.block{margin-bottom:28px}
+.block-title{font-family:var(--font-display);font-size:18px;font-weight:600;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.block-title::before{content:'';width:3px;height:18px;border-radius:2px;background:var(--accent);flex-shrink:0}
+.guide-card{border:1px solid var(--border);border-radius:var(--radius);background:linear-gradient(160deg,var(--bg-panel),var(--bg-elevated));overflow:hidden}
+.guide-body{padding:24px 26px;color:var(--text-dim);font-size:15.5px;line-height:1.9;letter-spacing:.01em}
+html[dir="rtl"] .guide-body{letter-spacing:0;line-height:2}
+.guide-body p{margin:0 0 14px}.guide-body p:last-child{margin:0}
+.guide-body a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.copy-wrap{border:1px solid var(--border);border-radius:var(--radius);background:#080c12;overflow:hidden}
+.copy-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;border-bottom:1px solid var(--border);background:var(--bg-elevated)}
+.copy-head span{font-size:12px;color:var(--text-faint)}
+.copy-btn{padding:7px 14px;border-radius:8px;border:1px solid rgba(0,229,199,.28);background:rgba(0,229,199,.1);color:var(--accent);font-family:var(--font-body);font-size:12px;cursor:pointer;transition:.2s}
+.copy-btn:hover{background:var(--accent);color:#04140F}
+.copy-body{padding:20px;font-family:var(--font-mono);font-size:13px;line-height:1.75;color:#c5d0de;white-space:pre-wrap;word-break:break-word;max-height:420px;overflow:auto}
+.files-section{margin-top:40px;padding-top:32px;border-top:1px solid var(--border)}
+.files-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;margin-bottom:20px}
+.files-head h2{font-family:var(--font-display);font-size:20px}
+.files-head p{font-size:13px;color:var(--text-faint)}
+.tree{border:1px solid var(--border);border-radius:var(--radius);background:var(--bg-panel);overflow:hidden}
+.tree-group{border-bottom:1px solid var(--border)}
+.tree-group:last-child{border-bottom:none}
+.tree-dir{padding:10px 16px;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);background:rgba(0,229,199,.05);border-bottom:1px solid var(--border)}
+.tree-item{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 16px;border-bottom:1px solid rgba(255,255,255,.04);transition:background .15s}
+.tree-item:last-child{border-bottom:none}
+.tree-item:hover{background:rgba(255,255,255,.03)}
+.tree-name{font-size:13px;color:var(--text);word-break:break-all}
+.tree-meta{font-size:11px;color:var(--text-faint);flex-shrink:0}
+.tree-dl{font-size:12px;color:var(--accent);flex-shrink:0;padding:5px 10px;border-radius:6px;border:1px solid rgba(0,229,199,.2);transition:.2s}
+.tree-dl:hover{background:var(--accent-dim)}
+.not-found{padding:100px 0;text-align:center}
+footer{padding:28px 0;border-top:1px solid var(--border);color:var(--text-faint);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="back" href="index.html#experience">
+      <svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      <span id="backLabel"></span>
+    </a>
+    <div class="lang-switch">
+      <button type="button" data-lang="fa" class="active">FA</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+  </div>
+</header>
+<main id="app"><div class="wrap not-found"><p id="loadingText"></p></div></main>
+<footer><div class="wrap">© Mohammad Javad Hosseinpour</div></footer>
+<script src="internship/data.js"></script>
+<script>
+const ICONS={
+  dl:'<svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>',
+  ext:'<svg viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14 20 4"/></svg>'
+};
+let LANG=localStorage.getItem("portfolio-lang")||"fa";
+let practices=null, manifest=null;
+
+const UI={
+  fa:{
+    back:"بازگشت به رودمپ",notFound:"پروژه پیدا نشد",loading:"در حال بارگذاری…",
+    downloadAll:"دانلود همه فایل‌ها (ZIP)",downloadFile:"دانلود",external:"سایت تمرین‌ها",
+    filesTitle:"فایل‌های پروژه",filesSub:"همان ساختار پوشه Internship — هر فایل یا یکجا",
+    copy:"کپی متن",copied:"کپی شد!",folder:"پروژه کارآموزی",
+    kindText:"متن",kindImage:"تصویر",kindBinary:"فایل"
+  },
+  en:{
+    back:"Back to roadmap",notFound:"Project not found",loading:"Loading…",
+    downloadAll:"Download all files (ZIP)",downloadFile:"Download",external:"Exercise platform",
+    filesTitle:"Project files",filesSub:"Same Internship folder structure — per file or all at once",
+    copy:"Copy text",copied:"Copied!",folder:"Internship project",
+    kindText:"text",kindImage:"image",kindBinary:"file"
+  }
+};
+
+function t(key){ return UI[LANG][key]; }
+
+function setLang(lang){
+  LANG=lang; localStorage.setItem("portfolio-lang",lang);
+  document.documentElement.lang=lang;
+  document.documentElement.dir=lang==="fa"?"rtl":"ltr";
+  document.querySelectorAll(".lang-switch button").forEach(b=>b.classList.toggle("active",b.dataset.lang===lang));
+  render();
+}
+
+function getId(){ return new URLSearchParams(location.search).get("id"); }
+
+function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+
+function bodyToHtml(text){
+  return esc(text).split("\n\n").map(p=>{
+    const linked=p.replace(/(https?:\/\/[^\s<&]+)/g,'<a href="$1" target="_blank" rel="noopener">$1</a>');
+    return `<p>${linked.replace(/\n/g,"<br>")}</p>`;
+  }).join("");
+}
+
+function kindLabel(kind){
+  if(kind==="image") return t("kindImage");
+  if(kind==="binary") return t("kindBinary");
+  return t("kindText");
+}
+
+function groupFiles(files){
+  const groups={};
+  files.forEach(f=>{
+    const parts=f.path.split("/");
+    const dir=parts.slice(0,-1).join("/")||parts[0];
+    if(!groups[dir]) groups[dir]=[];
+    groups[dir].push(f);
+  });
+  return Object.keys(groups).sort().map(dir=>({dir, files:groups[dir]}));
+}
+
+function copyText(text, btn){
+  const done=()=>{ btn.textContent=t("copied"); setTimeout(()=>{ btn.textContent=t("copy"); },2000); };
+  if(navigator.clipboard&&window.isSecureContext){
+    navigator.clipboard.writeText(text).then(done).catch(fallback);
+  }else fallback();
+  function fallback(){
+    const ta=document.createElement("textarea");
+    ta.value=text; ta.style.position="fixed"; ta.style.left="-9999px";
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand("copy"); done(); }catch(e){}
+    document.body.removeChild(ta);
+  }
+}
+
+function render(){
+  const app=document.getElementById("app");
+  document.getElementById("backLabel").textContent=t("back");
+  const id=getId();
+  const meta=practices?.[id];
+  const entry=manifest?.practices?.[id];
+  if(!meta||!entry){
+    app.innerHTML=`<div class="wrap not-found"><h1>${t("notFound")}</h1><a class="btn btn-ghost" href="index.html#experience">${t("back")}</a></div>`;
+    return;
+  }
+
+  const sections=(meta.sections||[]).map(sec=>{
+    const body=sec.body?.[LANG]||"";
+    const title=sec.title?.[LANG]||"";
+    if(sec.copyable){
+      return `<article class="block">
+        <h2 class="block-title">${esc(title)}</h2>
+        <div class="copy-wrap">
+          <div class="copy-head">
+            <span>${t("copy")}</span>
+            <button type="button" class="copy-btn" data-copy>${t("copy")}</button>
+          </div>
+          <div class="copy-body" data-text>${esc(body)}</div>
+        </div>
+      </article>`;
+    }
+    return `<article class="block">
+      <h2 class="block-title">${esc(title)}</h2>
+      <div class="guide-card"><div class="guide-body">${bodyToHtml(body)}</div></div>
+    </article>`;
+  }).join("");
+
+  const files=entry.files||[];
+  const tree=groupFiles(files).map(g=>`
+    <div class="tree-group">
+      <div class="tree-dir">${esc(g.dir)}</div>
+      ${g.files.map(f=>`
+        <div class="tree-item">
+          <span class="tree-name">${esc(f.name)}</span>
+          <span class="tree-meta">${kindLabel(f.kind)}</span>
+          <a class="tree-dl" href="${f.path}" download="${f.name}">${t("downloadFile")}</a>
+        </div>`).join("")}
+    </div>`).join("");
+
+  const zipBtn=entry.zip?`<a class="btn btn-primary" href="${entry.zip}" download>${ICONS.dl} ${t("downloadAll")}</a>`:"";
+  const external=meta.external?`<a class="btn btn-ghost" href="${meta.external}" target="_blank" rel="noopener">${t("external")} ${ICONS.ext}</a>`:"";
+
+  app.innerHTML=`
+    <section class="hero"><div class="wrap">
+      <div class="eyebrow">${t("folder")}</div>
+      <h1>${meta.title[LANG]}</h1>
+      <p class="hero-desc">${meta.desc[LANG]}</p>
+      <div class="hero-actions">${zipBtn}${external}</div>
+      <span class="folder-pill">${entry.folder}</span>
+    </div></section>
+    <section class="content"><div class="wrap">
+      ${sections}
+      <div class="files-section">
+        <div class="files-head">
+          <div>
+            <h2>${t("filesTitle")}</h2>
+            <p>${t("filesSub")} · ${files.length} ${LANG==="fa"?"فایل":"files"}</p>
+          </div>
+          ${entry.zip?`<a class="btn btn-primary" href="${entry.zip}" download>${ICONS.dl} ${t("downloadAll")}</a>`:""}
+        </div>
+        <div class="tree">${tree}</div>
+      </div>
+    </div></section>`;
+
+  document.title=`${meta.title[LANG]} — Internship`;
+
+  app.querySelectorAll("[data-copy]").forEach(btn=>{
+    btn.addEventListener("click",()=>{
+      const body=btn.closest(".copy-wrap").querySelector("[data-text]");
+      copyText(body.textContent, btn);
+    });
+  });
+}
+
+document.querySelectorAll(".lang-switch button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+
+(function init(){
+  document.getElementById("loadingText").textContent=t("loading");
+  if(window.INTERNSHIP_DATA){
+    practices=window.INTERNSHIP_DATA.practices;
+    manifest=window.INTERNSHIP_DATA.manifest;
+  }else{
+    practices={}; manifest={practices:{}};
+  }
+  setLang(LANG);
+})();
+</script>
+</body>
+</html>
